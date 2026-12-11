@@ -93,7 +93,7 @@ function App() {
           <p className="wedding-badge">शुभ विवाह</p>
           <div className="intro-sequence" aria-live="polite" aria-label="Wedding countdown introduction">
             <p className={`intro-line intro-days ${introStage === 'days' ? 'is-visible' : ''}`}>
-              <strong>62</strong> <span>days</span>
+              <strong>{Math.max(0, Math.ceil((new Date(2027, 1, 6) - new Date()) / 86400000))}</strong> <span>days</span>
             </p>
             <p className={`intro-line intro-for ${introStage === 'for' ? 'is-visible' : ''}`}>
               for
